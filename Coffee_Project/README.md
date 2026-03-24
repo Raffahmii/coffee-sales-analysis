@@ -83,7 +83,7 @@ Data was cleaned and transformed using SQL:
 ---
 
 ## 🖼 Dashboard Preview
-Check in folder dashboard/. . .
+![Dashboard](dashboard/Dashboard_Coffee_Sales.png)
 
 ---
 
